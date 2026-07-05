@@ -1,0 +1,154 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+background-color: #f8f9fa; /* Sleek light grey background */
+min-height: 100vh;
+}
+
+
+.main-header {
+background-color: #ffffff;
+border-bottom: 1px solid #e2e8f0;
+position: sticky;
+top: 0;
+z-index: 1000;
+box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+height: 70px;
+display: flex;
+align-items: center;
+}
+
+/* Header Container Alignment */
+.header-container {
+width: 100%;
+max-width: 1280px;
+margin: 0 auto;
+padding: 0 24px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+#logo {
+font-size: 22px;
+font-weight: 400;
+color: black; 
+text-decoration: none;
+letter-spacing: 2px;
+transition: color 0.2s ease;
+}
+
+/* Search Form Container */
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 0 1 400px; /* Allows the search bar to grow up to 400px wide maximum */
+}
+
+.search-form input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 2px solid #cccfd4;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-form input:focus {
+    border-color: #6d6c3f; 
+}
+
+.search-form button {
+    background-color: #6d6c3f;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.search-form button:hover {
+    background-color: WHITE;
+    color: #6d6c3f !important;
+    border: 1px solid #6d6c3f;
+}
+
+.nav-navigation {
+display: flex;
+align-items: center;
+}
+
+.nav-list {
+list-style: none;
+display: flex;
+align-items: center;
+gap: 24px;
+}
+
+
+.nav-list li a {
+font-size: 12px;
+font-weight: 500;
+color: black; 
+text-transform: uppercase;
+text-decoration: none;
+transition: color 0.15s ease;
+}
+
+
+/* Logout Button Link */
+.logout-button {
+background-color: #6d6c3f;
+color: white !important;
+padding: 8px 16px;
+border-radius: 6px;
+font-size: 13px ;
+font-weight: 600 ;
+transition: all 0.2s ease;
+display: inline-block;
+}
+
+.logout-button:hover {
+background-color: #ffe4e6; 
+border-color: #fca5a5;
+color: #b91c1c !important; 
+}
+
+#div {
+    color: white;
+    display: inline-block;
+    width : 20px;
+    height: 20px;
+    background-color: #6d6c3f;
+    border-radius: 50%;
+    margin-left: 4px;
+    text-align: center;
+    font-size: 16px;
+
+}
+#basket {
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.dashboard{
+    background-color: #6d6c3f;
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px ;
+    font-weight: 600 ;
+    transition: all 0.2s ease;
+    display: inline-block;
+}

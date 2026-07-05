@@ -1,0 +1,105 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Oriya:wght@400..700&display=swap');
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+background-color: #ECEBE9 ; /* Sleek light grey background */
+min-height: 100vh;
+}
+
+.product-container {
+    display : flex;
+
+}
+.product-image-side {
+    width: 50%;
+}
+.product-image-side img{
+    width: 100%;
+    
+}
+.product-details-side {
+    width: 50%;
+    padding: 80px 50px;
+}
+.product-title {
+    font-family: 'Playfair Display', serif; /* Elegant serif look from image */
+    font-style: italic;
+    font-size: 40px;
+    font-weight: 400;
+    color: #111;
+    margin-bottom: 20px;
+}
+.product-price {
+    font-size: 23px;
+    font-weight: 700;
+    color: #222;
+    font-style: italic;
+    margin-right: 20px;
+    font-family: "Noto Serif Oriya", serif;
+}
+.old-price {
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: line-through;
+    font-style: italic;
+    margin-top: 3px;
+    color: red;
+    font-family: "Noto Serif Oriya", serif;
+
+}
+.prices {
+    display: flex;
+    margin-bottom: 40px;
+}
+.product-description {
+    font-size: 19px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: #6d6969;
+}
+.quantity-label{
+    font-family: "Noto Serif Oriya", serif;
+    text-transform: capitalize;
+    font-size: 18px;
+    font-style: italic;
+}
+#quantity{
+    padding: 0px 10px;
+    width: 300px;
+    text-align: start;
+    height: 40px;
+    font-size: 16px;
+    font-family: "Noto Serif Oriya", serif;
+    border-color: #6d6c3f;
+    border-radius: 18px;
+    margin-top: 4px;
+    border-width: 2px;
+    margin-bottom: 15px
+}
+.add-to-cart-btn {
+    background-color: #6d6c3f;     /* Nice teal color matching the image */
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-transform: uppercase;
+    width: 300px;
+    letter-spacing: 2px;
+    font-family: "Noto Serif Oriya", serif;;
+}
+.add-to-cart-btn:focus{
+    border-color: #6d6c3f;
+}

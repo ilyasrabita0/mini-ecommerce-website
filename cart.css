@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+body {
+    width: 100%;
+    background-color: white !important;
+    
+}
+main {
+    width: 100%;
+    display: flex;
+    gap: 30px;
+}
+.img {
+    border: 1 solid black;
+    overflow: hidden;
+    border-radius: 15px;
+}
+.img img {
+    width: 200px;
+    height: 200px;
+}
+.product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px 10px 10px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+.left{
+    width: 50%;
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: column;
+}
+.right{
+    border: 1px solid gray;
+    width: 25%;
+    padding: 20px;
+    height: 360px;
+    border-radius: 16px;
+
+}
+.promo {
+    border-color: transparent !important;
+    font-size: 16px;
+}
+.apply {
+    display: flex;
+    align-items: center;
+    border: 1px solid gray;
+    padding: 5px 5px 5px 15px;
+    width: 100%;
+    border-radius: 18px;
+    height: 42px;
+    margin-bottom: 20px;
+}
+#btn-apply{
+    background-color: #6d6c3f;
+    color: white;
+    border: 1px solid #6d6c3f !important;
+    outline: none;
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    border-radius: 16px;
+    margin-left: auto;
+
+
+}
+.chekckout{
+    background-color: #6d6c3f;
+    color: white;
+    border: 1px solid #6d6c3f;
+    width: 100%;
+    height: 47px;
+    border-radius: 13px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    padding-top: 10px
+}
+.subtotal , .discount , .total{
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    text-transform: capitalize;
+    color: gray;
+    margin-bottom: 20px;
+}
+hr {
+    margin-bottom: 25px;
+}
+.total {
+    color: black;
+}
+.code {
+    color: black;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.same{
+    display: flex;
+}
+.amount {
+    margin-left: auto;
+}
+.amount1{
+    color: gray;
+}
+main{
+    width: 100%;
+    margin-top: 30px;
+    padding: 0px 40px;
+    justify-content: center;
+}
+h1 {
+    font-family: "Outfit", sans-serif;
+    text-transform: capitalize;
+    font-weight: 400;
+    margin: 15px 0px;
+
+}

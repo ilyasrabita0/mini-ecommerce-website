@@ -1,0 +1,56 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Poppins', sans-serif;
+}
+
+body {
+background-color: white; /* Sleek light grey background */
+min-height: 100vh;
+}
+
+.slider{
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.all {
+    font-family: 'Poppins', sans-serif;
+}
+.products {
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    padding: 20px 10px;
+    align-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+.product {
+    width: 24%;
+    border: 2px solid #6d6c3f;
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+}
+.img {
+    width: 100%;
+}
+.view {
+    display: inline-block;
+    background-color: #6d6c3f;
+    width: 100%;
+    text-decoration: none;
+    margin-top: 10px;
+    height: 40px;
+    padding-top: 9px;
+    border-radius: 12px;
+    color: white;
+}
+.price {
+    margin-top: 10px;
+}
+
